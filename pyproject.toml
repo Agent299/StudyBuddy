@@ -1,7 +1,7 @@
 [project]
-name = "ai-engineering-bootcamp-code"
+name = "StudyBuddy"
 version = "0.1.0"
-description = "All the code examples from the book AI Engineering Bootcamp"
+description = "StudyBuddy app"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -46,3 +46,6 @@ dependencies = [
 dev = [
     "langgraph-cli>=0.4.31",
 ]
+
+[tool.vercel]
+entrypoint = "v1-basic-chatbot.api.index:app"
